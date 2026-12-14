@@ -1,0 +1,6 @@
+dist
+.turbo
+pnpm-lock.yaml
+docs/ROADMAP.md
+docs/ROADMAP.en.md
+**/docs/original-prompt.md

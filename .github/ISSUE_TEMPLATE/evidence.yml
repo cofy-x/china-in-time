@@ -1,0 +1,33 @@
+name: 史料线索与纠错 / Evidence or correction
+description: 补充一个可复核的出处、分期或替代解释。中英文均可。
+title: '[Evidence] '
+body:
+  - type: markdown
+    attributes:
+      value: 这是公开讨论区。请只给可公开的书目、编号或链接，不上传受限图像、个人信息和私人证言。 Please cite public records only.
+  - type: input
+    id: topic
+    attributes:
+      label: 专题编号与具体对象 / Topic ID and detail
+      placeholder: 001 · 海晏堂西面，池缘左侧台阶
+    validations:
+      required: true
+  - type: textarea
+    id: citation
+    attributes:
+      label: 可核对的来源 / Citation
+      description: 机构、作者、题名、日期、藏品号、图号、页码或公开链接。没有网络版本也可以给书目。
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: 资料直接说明什么 / Observation
+      description: 区分记录日期与描绘年代，说明能直接观察到的内容。
+    validations:
+      required: true
+  - type: textarea
+    id: inference
+    attributes:
+      label: 建议如何调整 / Proposed change
+      description: 如有推断或不同观点，请注明依据与未知范围。

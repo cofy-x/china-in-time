@@ -1,0 +1,526 @@
+[
+  {
+    "id": "001",
+    "slug": "haiyantang",
+    "series": "sites",
+    "stage": "planned",
+    "zh": {
+      "title": "圆明园 · 海晏堂",
+      "period": "北京 · 乾隆时期、19 世纪遗存与今日",
+      "visit": "从池边沿石阶走向西立面。用中央贝壳定位，在相同视点比较铜版画、旧照片和今日遗址所能支持的三个阶段。首期只看前庭，预计漫游 3–5 分钟。",
+      "question": "雕像、栏杆和石阶在哪些时期有图证？喷水时序、色彩与植物分别能推断到什么程度？",
+      "next": "先对读西面铜版画与历史照片，标出贝壳、池缘、石阶等共同锚点。查找可用的当代测绘，列出三期缺证清单。"
+    },
+    "en": {
+      "title": "Yuanmingyuan · Haiyantang",
+      "period": "Beijing · Qianlong era, 19th-century remains and the present",
+      "visit": "Walk from the pool to the west façade. Use the carved shell to align three views from an engraving, an early photograph and a modern survey. Keep the first walk within the forecourt and aim for 3–5 minutes.",
+      "question": "Which periods document the statues, rails and stairs? How much can we infer about fountain timing, colour and planting?",
+      "next": "Compare the western engraving with the photograph. Mark common features including the shell, pool edge and stairs. Seek a modern survey and list the gaps for each period."
+    },
+    "sources": [
+      {
+        "zh": "故宫博物院 · 海晏堂西面铜版画",
+        "en": "Palace Museum · West façade engraving",
+        "url": "https://www.dpm.org.cn/collection/paint/370850.html"
+      },
+      {
+        "zh": "MIT · 西立面旧照，第 9 页",
+        "en": "MIT · West façade photograph, p. 9",
+        "url": "https://visualizingcultures.mit.edu/garden_perfect_brightness_03/ymy3_essay_05.pdf#page=9"
+      },
+      {
+        "zh": "清华大学 · 数字复原研究回顾",
+        "en": "Tsinghua University · Reconstruction research",
+        "url": "https://www.tsinghua.edu.cn/info/1182/97060.htm"
+      }
+    ]
+  },
+  {
+    "id": "002",
+    "slug": "qingming-rainbow-bridge",
+    "series": "scrolls",
+    "stage": "planned",
+    "zh": {
+      "title": "清明上河图 · 虹桥",
+      "period": "北宋 · 张择端本，汴河桥段",
+      "visit": "跟着一艘漕船走过桥下，再到桥面看船工落桅。只取两岸桥头、桥身与一段河道，保留原画水陆两处视点。",
+      "question": "画卷移动的视点怎样影响桥跨、街宽与水位？换用后代摹本会引入哪些不同的桥材和船型？",
+      "next": "锁定故宫藏本与局部边界，分别标注可见的木构、船具与人群，再画两套能解释遮挡关系的平面草图。"
+    },
+    "en": {
+      "title": "Qingming Scroll · Rainbow Bridge",
+      "period": "Northern Song · Zhang Zeduan’s Bian River scene",
+      "visit": "Follow a grain boat under the bridge, then look down at the lowered mast from the deck. Focus on the crossing, the two landings and one stretch of river.",
+      "question": "How do shifting viewpoints affect span, street width and water level? Which details change in later copies?",
+      "next": "Identify the exact Palace Museum scroll and crop. Trace timber, rigging and crowds, then propose two plans for the areas hidden by the bridge."
+    },
+    "sources": [
+      {
+        "zh": "故宫博物院 · 张择端清明上河图卷",
+        "en": "Palace Museum · Zhang Zeduan’s scroll",
+        "url": "https://www.dpm.org.cn/collection/paint/228226.html"
+      },
+      {
+        "zh": "故宫博物院 · 版本流传与摹本",
+        "en": "Palace Museum · Versions and copies",
+        "url": "https://www.dpm.org.cn/study_detail/100193.html"
+      }
+    ]
+  },
+  {
+    "id": "003",
+    "slug": "blue-green-mountains",
+    "series": "scrolls",
+    "stage": "planned",
+    "zh": {
+      "title": "千里江山图 · 青绿山水",
+      "period": "北宋 · 王希孟卷局部",
+      "visit": "从山脚退到江面，沿着一段水岸看三层山势展开。让青绿、留白和远近节奏决定空间，不指定真实山川坐标。",
+      "question": "哪些色带表现山石，哪些只服务于画面构图？平视时如何保留原卷的层次？",
+      "next": "选定同一卷中的连续局部，标明起止地物，列出前、中、远景和留白区域，为两个视高各做一张构图说明。"
+    },
+    "en": {
+      "title": "A Thousand Li · Blue-green landscape",
+      "period": "Northern Song · A passage from Wang Ximeng’s scroll",
+      "visit": "Move from the foothills onto water and watch three ridges unfold. Let pigments, blank space and rhythm shape the passage without assigning real-world coordinates.",
+      "question": "Which colour bands describe rock and which serve the composition? Can an eye-level view retain the depth of the scroll?",
+      "next": "Select a continuous passage and identify both ends. Map the three depth layers and negative space. Describe two viewing heights."
+    },
+    "sources": [
+      {
+        "zh": "故宫博物院 · 王希孟千里江山图卷",
+        "en": "Palace Museum · Wang Ximeng’s scroll",
+        "url": "https://www.dpm.org.cn/collection/paint/228354.html"
+      },
+      {
+        "zh": "故宫博物院 · 作品研究",
+        "en": "Palace Museum · A study of the work",
+        "url": "https://www.dpm.org.cn/journal/246784.html"
+      }
+    ]
+  },
+  {
+    "id": "004",
+    "slug": "nanjing-before-1937",
+    "series": "memory",
+    "stage": "planned",
+    "zh": {
+      "title": "南京 · 战前的一段商业街",
+      "period": "南京 · 以 1936 年为检索起点，街段待定",
+      "visit": "沿一段有图可考的街面看店铺与日常通行。另设可退出的年代对照，依据可核实资料讲述街区及居民生活的变化。",
+      "question": "哪些战前照片可以定位到同一街段？照片日期能否支持某项变化的时间或原因？",
+      "next": "在南京历史地图中找两个候选路口，再各找带日期的街景交叉定位。把战时背景和战前空间分栏，先核实人物隐私与授权。"
+    },
+    "en": {
+      "title": "Nanjing · A street before the war",
+      "period": "Nanjing · Start with the 1936 map, street undecided",
+      "visit": "Follow everyday life along one documented row of shops. Offer an optional comparison of periods to tell how the street and its residents changed.",
+      "question": "Which dated views identify the same street? Can those dates support a claim about when or why something changed?",
+      "next": "Locate two candidate intersections on period maps and seek dated street views. Keep wartime context separate from pre-war geometry. Review privacy and permissions first."
+    },
+    "sources": [
+      {
+        "zh": "中央研究院 · 南京百年历史地图目录",
+        "en": "Academia Sinica · Historical maps of Nanjing",
+        "url": "https://gis.sinica.edu.tw/nanjing/"
+      },
+      {
+        "zh": "南京大学档案馆 · 1937–1938 空间记忆，仅作背景",
+        "en": "Nanjing University Archives · 1937–38 context only",
+        "url": "https://historymuseum.nju.edu.cn/info/2821/76001.htm"
+      }
+    ]
+  },
+  {
+    "id": "005",
+    "slug": "dashuifa",
+    "series": "sites",
+    "stage": "planned",
+    "zh": {
+      "title": "圆明园 · 大水法",
+      "period": "北京 · 长春园西洋楼，年代待分期",
+      "visit": "从观水位置望向喷泉，移动几步分辨前景水法与后方建筑。把大水法与海晏堂分别定位，先做一个独立视域。",
+      "question": "版画里的高差、透视和水柱高度哪些有测量依据？现存石构能和哪幅画对应？",
+      "next": "对照《大水法正面》《观水法正面》建立视线图，给残件找独立定位依据，区分实测高差与喷泉演示参数。"
+    },
+    "en": {
+      "title": "Yuanmingyuan · Dashuifa",
+      "period": "Beijing · Western Mansions, periods to be established",
+      "visit": "Look out from the viewing area and move sideways to separate the fountain from the structures behind it. Study a single sightline independently of Haiyantang.",
+      "question": "What constrains levels, perspective and water height? Which elements in an engraving can be matched to surviving stones?",
+      "next": "Compare the two frontal engravings of the fountain and viewing area. Sketch sightlines, locate fragments independently and separate levels from simulated jet heights."
+    },
+    "sources": [
+      {
+        "zh": "故宫博物院 · 圆明园铜版画册",
+        "en": "Palace Museum · Yuanmingyuan engravings",
+        "url": "https://www.dpm.org.cn/collection/paint/228650.html"
+      },
+      {
+        "zh": "清华大学 · 史料与遗址调查方法",
+        "en": "Tsinghua University · Sources and fieldwork",
+        "url": "https://www.tsinghua.edu.cn/info/1177/26020.htm"
+      }
+    ]
+  },
+  {
+    "id": "006",
+    "slug": "baoen-pagoda",
+    "series": "sites",
+    "stage": "planned",
+    "zh": {
+      "title": "南京 · 大报恩寺琉璃塔",
+      "period": "南京 · 明清塔身，选定一次修缮后状态",
+      "visit": "从一块琉璃构件看向一层塔檐，随后退到能辨认塔身轮廓的视点。把历史塔身、遗址与当代展示建筑区分开。",
+      "question": "图像中的比例能否由构件尺寸校核？塔灯数量、颜色和点亮方式有哪些同期记载？",
+      "next": "先核一件有年代、位置和尺寸的琉璃构件，列两种历史图像的视角与差异。把夜景保留为独立的待证方案。"
+    },
+    "en": {
+      "title": "Nanjing · Porcelain Pagoda",
+      "period": "Nanjing · Select one Ming or Qing repair phase",
+      "visit": "Inspect a glazed component, then step back to see the eaves and silhouette. Distinguish the historic pagoda, surviving remains and contemporary display structure.",
+      "question": "Can measured components constrain the proportions in the images? What supports the number, colour and operation of the lights?",
+      "next": "Identify a dated, measured tile and its position. Compare two historic views. Keep the night scene as a separate proposal pending evidence."
+    },
+    "sources": [
+      {
+        "zh": "南京市地方志 · 金陵建筑",
+        "en": "Nanjing gazetteer · Architecture",
+        "url": "https://dfz.nanjing.gov.cn/gzdt/202503/t20250310_5091783.html"
+      },
+      {
+        "zh": "江苏 · 琉璃塔的前世与今生",
+        "en": "Jiangsu · The pagoda over time",
+        "url": "https://ydyl.jiangsu.gov.cn/art/2023/1/13/art_76472_10726280.html"
+      }
+    ]
+  },
+  {
+    "id": "007",
+    "slug": "chongwen-gate",
+    "series": "sites",
+    "stage": "planned",
+    "zh": {
+      "title": "北京 · 老城墙与崇文门",
+      "period": "北京 · 近代，具体年份随底片选定",
+      "visit": "从城外沿护城河走到城门前，看墙身、门洞和街路如何连接。第一段止于门内街口。",
+      "question": "城门、道路与河岸在照片拍摄时是否同时存在？不同镜头是否夸大了门楼与路面的距离？",
+      "next": "从崇文门影像展追索原始馆藏编号。用城墙转角、门洞和水岸三处锚点筛选能够互证的照片。"
+    },
+    "en": {
+      "title": "Beijing · Chongwen Gate and city wall",
+      "period": "Beijing · Date to be established from photographs",
+      "visit": "Approach the gate along the moat. Study how the wall, openings and street join, stopping at the first intersection inside.",
+      "question": "Did the gate, road and bank coexist as depicted? How did lens choice affect the apparent distance to the tower?",
+      "next": "Trace exhibit images to archive records. Use a wall corner, an opening and the bank to identify mutually consistent photographs."
+    },
+    "sources": [
+      {
+        "zh": "北京市政府 · 崇文门街区老照片展线索",
+        "en": "Beijing · Exhibition of Chongwen Gate photographs",
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260318_4560195.html"
+      }
+    ]
+  },
+  {
+    "id": "008",
+    "slug": "epang-platform",
+    "series": "sites",
+    "stage": "planned",
+    "zh": {
+      "title": "西安 · 阿房宫前殿台基",
+      "period": "西安 · 秦代营建遗址",
+      "visit": "沿一段夯土边界体会营建尺度，切换到剖面观察土层。文学中的宫殿意象另列为可选的艺术解读。",
+      "question": "考古证据能支持哪一段台基和哪一层营建活动？什么信息不足以推断地面建筑？",
+      "next": "把发掘区、勘探区与未知区分别标出。按报告列出完成程度和范围，拒绝把后世文学图景当成已经建成的宫殿。"
+    },
+    "en": {
+      "title": "Xi’an · Epang Palace platform",
+      "period": "Xi’an · Qin construction site",
+      "visit": "Follow one edge of the rammed-earth platform and inspect its layers in section. Treat the palace of later literature as a separate optional interpretation.",
+      "question": "Which extents and phases are supported by excavations? What remains unknown above ground?",
+      "next": "Map excavated, surveyed and unknown ground separately. Record the reported degree of completion and keep literary imagery out of the archaeological layer."
+    },
+    "sources": [
+      {
+        "zh": "西安市文物局 · 2025 年阿房宫遗址考古",
+        "en": "Xi’an Cultural Heritage Bureau · 2025 excavation",
+        "url": "https://wwj.xa.gov.cn/xwzx/wbzx/2005535230505029634.html"
+      },
+      {
+        "zh": "中国社会科学网 · 前殿遗址发掘",
+        "en": "Chinese Social Sciences Net · The platform excavation",
+        "url": "https://www.cssn.cn/skgz/bwyc/202601/t20260119_5969780.shtml"
+      }
+    ]
+  },
+  {
+    "id": "009",
+    "slug": "night-revels",
+    "series": "scrolls",
+    "stage": "planned",
+    "zh": {
+      "title": "韩熙载夜宴图 · 听乐",
+      "period": "南唐题材 · 故宫藏宋摹本",
+      "visit": "在听乐一段绕过屏风，看乐器、坐具与人物视线相互呼应。只演绎一个叙事片段。",
+      "question": "画中谁在不同段落重复出现？哪些屏风分隔叙事时间，哪些可用于推断真实陈设？",
+      "next": "逐段编号重复人物和屏风，画出听乐局部的视线关系。记录乐器辨识依据，暂不指定曲目。"
+    },
+    "en": {
+      "title": "The Night Revels of Han Xizai · Listening",
+      "period": "Southern Tang subject · Song copy in the Palace Museum",
+      "visit": "Move around one screen in the listening scene. Follow instruments, seats and gazes within a single narrative episode.",
+      "question": "Who appears more than once? Which screens divide narrative time and which give clues to the layout?",
+      "next": "Index repeated figures and screens. Draw sightlines and record the basis for instrument identification. Leave the music undecided."
+    },
+    "sources": [
+      {
+        "zh": "故宫博物院 · 韩熙载夜宴图卷",
+        "en": "Palace Museum · The Night Revels",
+        "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+      },
+      {
+        "zh": "故宫博物院 · 藏本与演绎说明",
+        "en": "Palace Museum · Copy and interpretation",
+        "url": "https://www.dpm.org.cn/classify_detail/180639.html"
+      }
+    ]
+  },
+  {
+    "id": "010",
+    "slug": "prosperous-suzhou",
+    "series": "scrolls",
+    "stage": "planned",
+    "zh": {
+      "title": "姑苏繁华图 · 水巷街市",
+      "period": "清代 · 徐扬画卷局部",
+      "visit": "从一段临水铺面转入街巷，回看桥下船只和驳岸。只选原卷里相连的一段水陆交界。",
+      "question": "画中店招能否辨读？岸线和铺面之间的接缝是否源于手卷压缩空间？",
+      "next": "从辽宁省博物馆藏本的展览记录追索对应图段，列出连续铺面和靠泊处。模糊招牌留空，分开记录近现代地名。"
+    },
+    "en": {
+      "title": "Prosperous Suzhou · Canal market",
+      "period": "Qing · A passage from Xu Yang’s scroll",
+      "visit": "Turn from waterside shops into a lane and look back at boats under a bridge. Study just one continuous stretch of waterfront.",
+      "question": "Which signs are legible? Where might the scroll compress the space between a shop and the bank?",
+      "next": "Identify the passage in the Liaoning Provincial Museum scroll. List adjacent shops and moorings. Leave illegible signs blank and keep modern place names separate."
+    },
+    "sources": [
+      {
+        "zh": "苏州市政府 · 辽宁省博物馆与苏州博物馆特展",
+        "en": "Suzhou · Joint museum exhibition",
+        "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202607/15576546892e418ba7455cac3bc83329.shtml"
+      }
+    ]
+  },
+  {
+    "id": "011",
+    "slug": "fuchun-mountains",
+    "series": "scrolls",
+    "stage": "planned",
+    "zh": {
+      "title": "富春山居图 · 江上行舟",
+      "period": "元代 · 黄公望无用师卷局部",
+      "visit": "从一叶小舟看岸线慢慢移过。让笔触疏密控制山体层次，用水面留白引导航向。",
+      "question": "哪些空白属于江面，哪些是图卷残缺或笔墨省略？不同版本的接续能否成立？",
+      "next": "锁定无用师卷的一段连续画面，逐处标记留白性质与纸缝。把《剩山图》的衔接列作独立研究问题。"
+    },
+    "en": {
+      "title": "Dwelling in the Fuchun Mountains · By boat",
+      "period": "Yuan · Huang Gongwang, Master Wuyong scroll",
+      "visit": "Drift past one riverbank. Translate changing brush density into depth and use the unpainted river surface to guide the route.",
+      "question": "Does a gap represent water, omission or loss? What supports a proposed join between sections?",
+      "next": "Choose an intact passage in the Master Wuyong scroll. Record blank areas and paper joins. Study the fragment Remaining Mountain separately."
+    },
+    "sources": [
+      {
+        "zh": "台北故宫 · 无用师卷，典藏号 1194",
+        "en": "National Palace Museum · Record 1194",
+        "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1194?dep=P"
+      },
+      {
+        "zh": "新华社 · 《剩山图》与分藏资料",
+        "en": "Xinhua · The two surviving sections",
+        "url": "https://www.news.cn/20251111/39f1ef94300d48aa8ffdad98fd5f84a2/c.html"
+      }
+    ]
+  },
+  {
+    "id": "012",
+    "slug": "shanghai-nanjing-road",
+    "series": "cities",
+    "stage": "planned",
+    "zh": {
+      "title": "上海 · 南京路街角",
+      "period": "上海 · 1930 年前后，门牌待核",
+      "visit": "沿店铺檐下走到路口，听街声，看招牌与公共交通。把空间收在同一张可定位照片的视野里。",
+      "question": "不同年代的路名、店号和电车设施能否在同一时点成立？",
+      "next": "从编号 1856 的影像记录追查原图与方向。用同期地图、商号录复核一个街角，单独核对公共交通线路。"
+    },
+    "en": {
+      "title": "Shanghai · A corner of Nanjing Road",
+      "period": "Shanghai · Around 1930, address to be checked",
+      "visit": "Walk beneath shop awnings toward a junction. Study signs, street sounds and transit within the limits of one identifiable photograph.",
+      "question": "Can the street names, businesses and tram infrastructure be placed in the same year?",
+      "next": "Start with image 1856. Establish viewing direction and check one corner against a contemporary map, business directory and transit route."
+    },
+    "sources": [
+      {
+        "zh": "Virtual Shanghai · 南京路，影像 1856",
+        "en": "Virtual Shanghai · Nanking Road, image 1856",
+        "url": "https://www.virtualshanghai.net/Photos/Images?ID=1856"
+      },
+      {
+        "zh": "上海 · 大陆商场旧影与改建资料",
+        "en": "Shanghai · Dalu Arcade alterations and photographs",
+        "url": "https://sghexport.shobserver.com/html/baijiahao/2020/12/04/308932.html"
+      }
+    ]
+  },
+  {
+    "id": "013",
+    "slug": "dongsi-hutong",
+    "series": "cities",
+    "stage": "planned",
+    "zh": {
+      "title": "北京 · 胡同与东四牌楼",
+      "period": "北京 · 以 1950 年影像线索起查",
+      "visit": "从一条胡同口走向东四街面，观察牌楼如何框住远处的屋脊和街市。只做有街巷关系依据的一段。",
+      "question": "现代展示、回忆文章和旧照中的牌楼有何区别？旧街宽度能否从沿线院墙定位？",
+      "next": "循北京市公开报道寻找 1950 年照片原件，找一份相近年份的地图。标出胡同口、街角和牌楼的相对位置。"
+    },
+    "en": {
+      "title": "Beijing · Dongsi archways and hutongs",
+      "period": "Beijing · Begin with a lead to a 1950 photograph",
+      "visit": "Walk from a hutong mouth onto the main street. Study how an archway frames rooflines and shops along one documented approach.",
+      "question": "How do the original archways differ from later displays? Can the courtyard walls constrain the historic street width?",
+      "next": "Follow the municipal account back to the 1950 photograph. Obtain a map close in date and plot the lane mouth, street corner and archway."
+    },
+    "sources": [
+      {
+        "zh": "北京市政府 · 东四牌楼与旧照线索",
+        "en": "Beijing · Dongsi and the earlier photograph",
+        "url": "https://www.beijing.gov.cn/renwen/sy/whkb/202006/t20200604_1916305.html"
+      }
+    ]
+  },
+  {
+    "id": "014",
+    "slug": "chaotianmen-steps",
+    "series": "cities",
+    "stage": "planned",
+    "zh": {
+      "title": "重庆 · 朝天门码头",
+      "period": "重庆 · 老码头，年代与水位待核",
+      "visit": "从江边沿一级级石梯上行，回头辨认岸线与船只。借一次货物转运讲清重庆的垂直街道。",
+      "question": "江水涨落改变了多少可见台阶？不同版本的城门和码头改建能否分期？",
+      "next": "先找带季节或水位信息的老影像，以一处固定石构为高程参照。列明现代仿建与历史遗存的界线。"
+    },
+    "en": {
+      "title": "Chongqing · Chaotianmen wharf",
+      "period": "Chongqing · Historic landing, season and date open",
+      "visit": "Climb the stone steps from the river and look back at the boats. Use one transfer of goods to reveal the vertical street network.",
+      "question": "How many steps did the water cover? Which gate and landing belong to the selected period?",
+      "next": "Seek a historic view with a known season or river level. Use fixed masonry as a height reference and separate later replicas from older fabric."
+    },
+    "sources": [
+      {
+        "zh": "重庆市政府 · 朝天门改建沿革",
+        "en": "Chongqing · Changes at Chaotianmen",
+        "url": "https://www.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdxm/dtxx/202105/t20210531_9347352.html"
+      },
+      {
+        "zh": "中新网 · 旧码头图像线索",
+        "en": "China News Service · Earlier wharf images",
+        "url": "https://www.chinanews.com.cn/cul/2015/01-28/7013460.shtml"
+      }
+    ]
+  },
+  {
+    "id": "015",
+    "slug": "canton-factories",
+    "series": "cities",
+    "stage": "planned",
+    "zh": {
+      "title": "广州 · 十三行商馆区",
+      "period": "广州 · 十八至十九世纪，选一幅画定年",
+      "visit": "从珠江岸边走向商馆前的街口。围绕一座商馆、一处泊位和一排店铺观察贸易往来。",
+      "question": "哪些立面、招牌和货物能相互印证？外销画的取景与迎合市场的构图有哪些偏差？",
+      "next": "在外销画目录中选两幅可断代的同向图像，对照岸线和建筑间距。逐项查店名与货物记录。"
+    },
+    "en": {
+      "title": "Guangzhou · Thirteen Factories",
+      "period": "Guangzhou · Select a dated 18th- or 19th-century view",
+      "visit": "Approach the trading houses from the Pearl River. Follow one berth, a trading house and a short row of shops.",
+      "question": "Which façades, signs and goods can be cross-checked? How might the export market have shaped the composition?",
+      "next": "Compare two dated trade paintings looking in the same direction. Trace the shoreline and gaps between buildings. Check names and goods in trade records."
+    },
+    "sources": [
+      {
+        "zh": "香港艺术馆 · 广州购物志与外销艺术",
+        "en": "Hong Kong Museum of Art · Shopping in Canton",
+        "url": "https://hk.art.museum/sc/web/ma/exhibitions-and-events/shopping-in-canton-china-trade-art-in-the-18th-and-19th-centuries-phase2.html"
+      }
+    ]
+  },
+  {
+    "id": "016",
+    "slug": "yunan-salt-town",
+    "series": "memory",
+    "stage": "planned",
+    "zh": {
+      "title": "三峡 · 蓄水前的云安镇",
+      "period": "重庆云阳 · 搬迁前后，具体水位待查",
+      "visit": "沿盐厂外的一段老街走向码头，对照蓄水前后的街道与江面。用得到许可的生活记忆讲述迁徙。",
+      "question": "不同阶段的水位和街道坐标怎样对应？哪些口述可以公开，哪些细节应隐去？",
+      "next": "核对云安镇旧地图与有日期的影像。先列出公开的水位资料和需要另行征求同意的口述，不征集可识别个人的公开附件。"
+    },
+    "en": {
+      "title": "Three Gorges · Yun’an before inundation",
+      "period": "Yunyang, Chongqing · Before and after relocation",
+      "visit": "Follow a street from the salt works to the wharf. Compare the old route with the river after impoundment, including local recollections only with permission.",
+      "question": "How does each water level relate to the old streets? What may be made public and what should be withheld?",
+      "next": "Compare an old town map with dated views. Separate public water records from oral histories requiring consent. Avoid identifiable public submissions."
+    },
+    "sources": [
+      {
+        "zh": "重庆 · 云阳盐业与云安镇记忆",
+        "en": "Chongqing · Yun’an and its salt industry",
+        "url": "https://www.12371.gov.cn/h5/article/1575911887327531008/h5/content_1575911887327531008.html"
+      }
+    ]
+  },
+  {
+    "id": "017",
+    "slug": "jiuzhou-qingyan",
+    "series": "sites",
+    "stage": "planned",
+    "zh": {
+      "title": "圆明园 · 九洲清晏",
+      "period": "北京 · 先核对一段清代营建时期",
+      "visit": "将园林范围从西洋楼扩展到中式园居。从一段水岸走到院门，观察院落、叠石和水面之间的关系。",
+      "question": "不同图档里名称、开间和院落有哪些改动？哪些视角属于同一营建阶段？",
+      "next": "对读《圆明园四十景图》相关图景和样式雷研究，整理名称异写与改建时间线，先选一个证据连续的院落。"
+    },
+    "en": {
+      "title": "Yuanmingyuan · Jiuzhou Qingyan",
+      "period": "Beijing · Identify one Qing construction phase",
+      "visit": "Extend the garden studies to a Chinese residential courtyard. Walk from the water to its gate, tracing rockwork and reflected views.",
+      "question": "Which names, bay counts and courtyard layouts changed between records? Which views belong to a single phase?",
+      "next": "Compare the Forty Views with studies of the Lei family archives. List name variants and renovations. Select one well-documented courtyard."
+    },
+    "sources": [
+      {
+        "zh": "圆明园研究 · 图档与营建变迁",
+        "en": "Yuanmingyuan studies · Plans and building phases",
+        "url": "https://www.yuanmingyuanpark.cn/xs/ktsb/202006/t20200618_4410271.html"
+      },
+      {
+        "zh": "清华大学 · 园居研究回顾",
+        "en": "Tsinghua University · Garden research",
+        "url": "https://www.tsinghua.edu.cn/info/1182/97060.htm"
+      }
+    ]
+  }
+]

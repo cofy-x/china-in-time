@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f5eb" />
+    <meta
+      name="description"
+      content="重见山河 · 中国历史空间的开放研究与创作计划。查找选题、史料线索与下一步。"
+    />
+    <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>重见山河 · China in Time</title>
+  </head>
+  <body>
+    <header class="masthead frame">
+      <div class="identity">
+        <img src="./mark.svg" width="36" height="36" alt="" /><span>CHINA IN TIME</span>
+      </div>
+      <nav aria-label="项目" id="top">
+        <a
+          class="guide"
+          id="guide"
+          href="https://github.com/cofy-x/china-in-time/blob/main/.x/workflow.md"
+          target="_blank"
+          rel="noreferrer"
+          >开题指南</a
+        >
+        <a
+          href="https://github.com/cofy-x/china-in-time"
+          target="_blank"
+          rel="noreferrer"
+          class="external"
+          >GitHub</a
+        >
+        <button id="language" type="button" lang="en">English</button>
+      </nav>
+    </header>
+    <main class="frame">
+      <div class="cover">
+        <div>
+          <h1 id="title">重见山河</h1>
+          <p id="subtitle">从古画、旧照与遗址，筹划一段历史漫游。</p>
+        </div>
+      </div>
+      <section aria-labelledby="catalog-title">
+        <div class="section-row">
+          <h2 id="catalog-title">选题目录</h2>
+          <span class="tally" id="tally"></span>
+          <label class="search">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.8" />
+              <path d="m16 16 5 5" />
+            </svg>
+            <input
+              type="search"
+              id="query"
+              autocomplete="off"
+              placeholder="搜索地名、画作或编号"
+              aria-label="搜索选题"
+              maxlength="80"
+            />
+          </label>
+        </div>
+        <div id="filters" role="group" aria-label="选择系列"></div>
+        <span id="result" class="sr-only" role="status"></span>
+        <div class="shelves" id="shelves">
+          <div id="list"></div>
+          <article id="detail" aria-labelledby="topic-title" hidden>
+            <div class="eyebrow">
+              <span id="chapter"></span>
+              <span id="stage"></span>
+            </div>
+            <h3 id="topic-title"></h3>
+            <p id="period"></p>
+            <div class="actions">
+              <button id="copy" type="button"></button>
+              <button id="toggle" type="button" aria-controls="prompt" aria-expanded="false"></button>
+            </div>
+            <p id="feedback" role="status"></p>
+            <textarea
+              hidden
+              readonly
+              id="prompt"
+              rows="10"
+              spellcheck="false"
+              aria-label="开工提示"
+            ></textarea>
+            <p id="visit"></p>
+            <dl>
+              <div>
+                <dt id="q-label"></dt>
+                <dd id="question"></dd>
+              </div>
+              <div>
+                <dt id="n-label"></dt>
+                <dd id="next"></dd>
+              </div>
+            </dl>
+            <h4 id="sources-title"></h4>
+            <ul id="sources"></ul>
+          </article>
+        </div>
+        <div id="empty" hidden>
+          <p id="no-matches"></p>
+          <button id="reset" type="button"></button>
+        </div>
+      </section>
+      <noscript
+        >请启用 JavaScript 或阅读
+        <a href="https://github.com/cofy-x/china-in-time/blob/main/docs/ROADMAP.md">GitHub 选题目录</a
+        >。</noscript
+      >
+    </main>
+    <footer class="frame">
+      <span>COFY-X &nbsp; / &nbsp; CHINA IN TIME</span><span id="notice"></span>
+    </footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

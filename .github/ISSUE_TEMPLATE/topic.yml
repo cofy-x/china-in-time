@@ -1,0 +1,31 @@
+name: 选题建议 / Propose a topic
+description: 建议一个地点、一段街道或一幅画中的具体片段。
+title: '[Topic] '
+body:
+  - type: markdown
+    attributes:
+      value: 先查现有选题，避免重复。请保护私人信息，只分享可公开的来源。 Please share public references only.
+  - type: input
+    id: scope
+    attributes:
+      label: 地点、年代或藏本 / Place, period or work
+    validations:
+      required: true
+  - type: textarea
+    id: visit
+    attributes:
+      label: 观众的一段体验 / A short visitor route
+      description: 从哪里开始，看到什么，在哪里停下？
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 史料入口 / Source lead
+      description: 提供馆藏号、书目、图号或公开链接。
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: 需要核实的关键问题 / Main uncertainty
