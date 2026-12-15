@@ -621,3 +621,18 @@ footer span:first-child {
     font-size: 16px;
   }
 }
+.enter-scene:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 12px 0;
+  padding: 7px 19px;
+  border-radius: 4px;
+  color: var(--card);
+  background: var(--red);
+  font-weight: 600;
+  text-decoration: none;
+}
+.enter-scene:hover {
+  background: var(--text);
+}

@@ -39,7 +39,24 @@ function saveState() {
   if (lang === 'en') p.set('lang', 'en');
   history.replaceState(null, '', `#${p.toString()}`);
 }
+function sceneLink(id: string, topic: Topic | undefined) {
+  const link = element<HTMLAnchorElement>(id);
+  link.hidden = !topic || topic.stage !== 'published';
+  if (!topic || link.hidden) {
+    link.removeAttribute('href');
+    return;
+  }
+  const base =
+    location.protocol === 'file:' ? 'https://cofy-x.github.io/china-in-time/' : '/china-in-time/';
+  link.href = base + topic.slug + '/' + tr('', '?lang=en');
+  link.textContent =
+    id === 'featured' ? tr('游览海晏堂 →', 'Visit Haiyantang →') : tr('进入漫游 →', 'Start the walk →');
+}
 function staticLabels() {
+  sceneLink(
+    'featured',
+    topics.find((t) => t.slug === 'haiyantang'),
+  );
   document.documentElement.lang = tr('zh-CN', 'en');
   set('language', tr('English', '中文'));
   element('language').lang = tr('en', 'zh-CN');
@@ -51,8 +68,8 @@ function staticLabels() {
   set(
     'subtitle',
     tr(
-      '从古画、旧照与遗址，筹划一段历史漫游。',
-      'An open research atlas for future walks through China’s past.',
+      '从古画、旧照与遗址出发，走进历史现场。',
+      'Explore China’s past through paintings, photographs and surviving ruins.',
     ),
   );
   set('catalog-title', tr('选题目录', 'Project index'));
@@ -101,6 +118,7 @@ function showPrompt(open: boolean) {
 }
 
 function showDetail(t: Topic) {
+  sceneLink('enter', t);
   const c = t[lang];
   revision++;
   set('chapter', `${t.id}  /  ${series[t.series][lang]}`);

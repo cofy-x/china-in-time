@@ -10,7 +10,9 @@ What changed between a court engraving and a photograph of the same fountain? Ho
 
 China in Time is an open project for building walkable historical spaces in Blender and Three.js. Each experience lets visitors trace a visible detail back to its evidence, the decisions behind it and the questions that remain.
 
-**The current release is a planning catalog.** The 17 initial topics cover sites and gardens, painted worlds, city life, and memories of change and conflict. A local interactive study of [Haiyantang’s west forecourt](packages/scene-haiyantang/README.md) is in review. The landscape above is an original illustration. The [index](docs/ROADMAP.en.md) records the actual stage of each study.
+**[Visit Haiyantang](https://cofy-x.github.io/china-in-time/haiyantang/?lang=en)**
+
+The 17 initial topics cover sites and gardens, painted worlds, city life, and memories of change and conflict. An interactive study of [Haiyantang’s west forecourt](packages/scene-haiyantang/README.md) is open to visitors. The landscape above is an original illustration. The [index](docs/ROADMAP.en.md) records the actual stage of each study.
 
 ## Start a study
 
@@ -33,7 +35,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-For the English study, open `/china-in-time/haiyantang/?lang=en` on the same server. Press C to compare periods, E to read the evidence and 1–6 to choose a viewpoint. The unreleased study is separate from the offline catalog. Run `pnpm --dir packages/scene-haiyantang portable` for a self-contained copy of the [3D study](packages/scene-haiyantang/README.md).
+For the English study, open `/china-in-time/haiyantang/?lang=en` on the same server. Press C to compare periods, E to read the evidence and 1–6 to choose a viewpoint. The 3D experience is separate from the offline catalog. Run `pnpm --dir packages/scene-haiyantang portable` for a self-contained copy of the [3D study](packages/scene-haiyantang/README.md).
 
 Use `pnpm roadmap` after editing [catalog data](catalog/topics.json), `pnpm check` to validate, test and build, and `pnpm preview` to inspect the build. Run `pnpm offline` for a self-contained `apps/portal/dist/China-in-Time.html`. External research links require a network connection.
 

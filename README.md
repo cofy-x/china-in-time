@@ -10,7 +10,9 @@
 
 我们用 Blender 与 Three.js 制作可以在浏览器里行走的历史场景。每个场景都保留一条从画面细节回到史料、判断与争议的路径。
 
-**当前开放的是选题目录。** 首批收录 17 个研究计划，覆盖建筑与园林、画中游、城市记忆、变迁与战争记忆。[001 海晏堂西前庭](packages/scene-haiyantang/README.md)已有本地交互稿，正在复核。题图为原创装饰画。各专题的当前进度见选题目录。
+**[进入海晏堂西前庭](https://cofy-x.github.io/china-in-time/haiyantang/)**
+
+首批收录 17 个研究计划，覆盖建筑与园林、画中游、城市记忆、变迁与战争记忆。[001 海晏堂西前庭](packages/scene-haiyantang/README.md)已开放游览。题图为原创装饰画。各专题的当前进度见选题目录。
 
 ## 从哪里开始
 
@@ -43,7 +45,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-本地调试 001 时，在同一服务打开 `/china-in-time/haiyantang/`。按 C 拖动比较两个时期，按 E 查看证据，按数字键 1–6 换站。[专题说明](packages/scene-haiyantang/README.md)列出触控方式、建模源和复核步骤。专题尚未发布。`pnpm offline` 只打包目录。要离线复核三维作品，另运行 `pnpm --dir packages/scene-haiyantang portable`。
+本地调试 001 时，在同一服务打开 `/china-in-time/haiyantang/`。按 C 拖动比较两个时期，按 E 查看证据，按数字键 1–6 换站。[专题说明](packages/scene-haiyantang/README.md)列出触控方式、建模源和复核步骤。`pnpm offline` 只打包目录。要离线复核三维作品，另运行 `pnpm --dir packages/scene-haiyantang portable`。
 
 | 命令             | 用途                                                                         |
 | ---------------- | ---------------------------------------------------------------------------- |

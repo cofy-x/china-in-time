@@ -30,7 +30,7 @@ Run `node scripts/brief.ts 001 --en` in the repository root for a handoff prompt
 
 ### 001 · Yuanmingyuan · Haiyantang
 
-**Sites & gardens** · Review · Changchun Yuan, Beijing · Qianlong engraving, 19th-century photographs and ruins in 2021
+**Sites & gardens** · Published · Changchun Yuan, Beijing · Qianlong engraving, 19th-century photographs and ruins in 2021
 
 Face the carved shell from the west bank. Follow the north stair past water spilling from a fish into a row of stone cups. Look back at the zodiac figures from the terrace. Return to the pool to compare three periods and save a triptych. Allow 3–5 minutes.
 

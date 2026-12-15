@@ -10,9 +10,11 @@ Find the carved shell between the two rows of zodiac figures. Follow the curving
 
 首段含停读约 3–5 分钟。复原范围止于海晏堂西前庭、双阶与二层西门外。故宫藏第十幅铜版画、按 MIT 著录为 1873 年的奥尔末照片和以 2021 年 2 月 17 日为主的遗址观察，分别对应三套推演。共用坐标和步道，只有第一期可以上楼。没有实测控制点的尺寸、材质、残件位置和水势均在作品内标明解释范围。
 
+[在线游览](https://cofy-x.github.io/china-in-time/haiyantang/) · [Visit in English](https://cofy-x.github.io/china-in-time/haiyantang/?lang=en)
+
 ## 从本地进入
 
-在仓库根目录使用 Node.js 24、pnpm 11 和支持 WebGL 2 的浏览器。已带运行资产，观看无需安装 Blender。目录进度为复核。下列入口供本地预览。
+在仓库根目录使用 Node.js 24、pnpm 11 和支持 WebGL 2 的浏览器。已带运行资产，观看无需安装 Blender。下列入口供本地预览。
 
 ```sh
 pnpm install --frozen-lockfile
