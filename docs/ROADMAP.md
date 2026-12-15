@@ -30,15 +30,15 @@
 
 ### 001 · 圆明园 · 海晏堂
 
-**建筑与园林** · 规划中 · 北京 · 乾隆时期、19 世纪遗存与今日
+**建筑与园林** · 复核中 · 北京长春园 · 乾隆铜版画、19 世纪旧照与 2021 年遗址
 
-从池边沿石阶走向西立面。用中央贝壳定位，在相同视点比较铜版画、旧照片和今日遗址所能支持的三个阶段。首期只看前庭，预计漫游 3–5 分钟。
+从池西望向石贝壳，沿北阶看水从鱼口流入一排石杯。走上门前平台，回望两列生肖。再到池边，换看三期景象，留下一幅三联画。首段约 3–5 分钟。
 
 **待证** · 雕像、栏杆和石阶在哪些时期有图证？喷水时序、色彩与植物分别能推断到什么程度？
 
-**下一步** · 先对读西面铜版画与历史照片，标出贝壳、池缘、石阶等共同锚点。查找可用的当代测绘，列出三期缺证清单。
+**下一步** · 用一台真实手机在两档画质下各走完六站，记录机型、分辨率、行走帧耗时中位数和 P95，复测取景、对照与重进。
 
-[故宫博物院 · 海晏堂西面铜版画](https://www.dpm.org.cn/collection/paint/370850.html) · [MIT · 西立面旧照，第 9 页](https://visualizingcultures.mit.edu/garden_perfect_brightness_03/ymy3_essay_05.pdf#page=9) · [清华大学 · 数字复原研究回顾](https://www.tsinghua.edu.cn/info/1182/97060.htm)
+[故宫博物院 · 海晏堂西面铜版画](https://www.dpm.org.cn/collection/paint/370850.html) · [MIT · 西立面旧照，第 9 页](https://visualizingcultures.mit.edu/garden_perfect_brightness_03/ymy3_essay_05.pdf#page=9) · [史密森学会 · 塞弗幻灯片集，西门局部](https://ids.si.edu/ids/iiif/FS-FSA_A1998.01_65/100,16,2520,1995/full/0/default.jpg) · [清华大学 · 数字复原研究回顾](https://www.tsinghua.edu.cn/info/1182/97060.htm) · [中研院 · 海晏堂与喷泉平面图，图九](https://mingqing.sinica.edu.tw/Academic_Detail/785) · [钉钉 · 2021 年海晏堂遗址](https://commons.wikimedia.org/wiki/File:Haiyantang,_Old_Summer_Palace.jpg)
 
 `node scripts/brief.ts 001`
 

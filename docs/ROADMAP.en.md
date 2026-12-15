@@ -30,15 +30,15 @@ Run `node scripts/brief.ts 001 --en` in the repository root for a handoff prompt
 
 ### 001 · Yuanmingyuan · Haiyantang
 
-**Sites & gardens** · Planned · Beijing · Qianlong era, 19th-century remains and the present
+**Sites & gardens** · Review · Changchun Yuan, Beijing · Qianlong engraving, 19th-century photographs and ruins in 2021
 
-Walk from the pool to the west façade. Use the carved shell to align three views from an engraving, an early photograph and a modern survey. Keep the first walk within the forecourt and aim for 3–5 minutes.
+Face the carved shell from the west bank. Follow the north stair past water spilling from a fish into a row of stone cups. Look back at the zodiac figures from the terrace. Return to the pool to compare three periods and save a triptych. Allow 3–5 minutes.
 
 **Question** · Which periods document the statues, rails and stairs? How much can we infer about fountain timing, colour and planting?
 
-**Next step** · Compare the western engraving with the photograph. Mark common features including the shell, pool edge and stairs. Seek a modern survey and list the gaps for each period.
+**Next step** · Walk all six stops on a physical phone at both quality settings. Record the device, resolution, median and 95th-percentile frame times, then retest framing, comparison and re-entry.
 
-[Palace Museum · West façade engraving](https://www.dpm.org.cn/collection/paint/370850.html) · [MIT · West façade photograph, p. 9](https://visualizingcultures.mit.edu/garden_perfect_brightness_03/ymy3_essay_05.pdf#page=9) · [Tsinghua University · Reconstruction research](https://www.tsinghua.edu.cn/info/1182/97060.htm)
+[Palace Museum · West façade engraving](https://www.dpm.org.cn/collection/paint/370850.html) · [MIT · West façade photograph, p. 9](https://visualizingcultures.mit.edu/garden_perfect_brightness_03/ymy3_essay_05.pdf#page=9) · [Smithsonian · West entrance, Sever collection](https://ids.si.edu/ids/iiif/FS-FSA_A1998.01_65/100,16,2520,1995/full/0/default.jpg) · [Tsinghua University · Reconstruction research](https://www.tsinghua.edu.cn/info/1182/97060.htm) · [Academia Sinica · Plan of the fountains, fig. 9](https://mingqing.sinica.edu.tw/Academic_Detail/785) · [钉钉 · Haiyantang ruins in 2021](https://commons.wikimedia.org/wiki/File:Haiyantang,_Old_Summer_Palace.jpg)
 
 `node scripts/brief.ts 001 --en`
 

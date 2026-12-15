@@ -3,20 +3,20 @@
     "id": "001",
     "slug": "haiyantang",
     "series": "sites",
-    "stage": "planned",
+    "stage": "review",
     "zh": {
       "title": "圆明园 · 海晏堂",
-      "period": "北京 · 乾隆时期、19 世纪遗存与今日",
-      "visit": "从池边沿石阶走向西立面。用中央贝壳定位，在相同视点比较铜版画、旧照片和今日遗址所能支持的三个阶段。首期只看前庭，预计漫游 3–5 分钟。",
+      "period": "北京长春园 · 乾隆铜版画、19 世纪旧照与 2021 年遗址",
+      "visit": "从池西望向石贝壳，沿北阶看水从鱼口流入一排石杯。走上门前平台，回望两列生肖。再到池边，换看三期景象，留下一幅三联画。首段约 3–5 分钟。",
       "question": "雕像、栏杆和石阶在哪些时期有图证？喷水时序、色彩与植物分别能推断到什么程度？",
-      "next": "先对读西面铜版画与历史照片，标出贝壳、池缘、石阶等共同锚点。查找可用的当代测绘，列出三期缺证清单。"
+      "next": "用一台真实手机在两档画质下各走完六站，记录机型、分辨率、行走帧耗时中位数和 P95，复测取景、对照与重进。"
     },
     "en": {
       "title": "Yuanmingyuan · Haiyantang",
-      "period": "Beijing · Qianlong era, 19th-century remains and the present",
-      "visit": "Walk from the pool to the west façade. Use the carved shell to align three views from an engraving, an early photograph and a modern survey. Keep the first walk within the forecourt and aim for 3–5 minutes.",
+      "period": "Changchun Yuan, Beijing · Qianlong engraving, 19th-century photographs and ruins in 2021",
+      "visit": "Face the carved shell from the west bank. Follow the north stair past water spilling from a fish into a row of stone cups. Look back at the zodiac figures from the terrace. Return to the pool to compare three periods and save a triptych. Allow 3–5 minutes.",
       "question": "Which periods document the statues, rails and stairs? How much can we infer about fountain timing, colour and planting?",
-      "next": "Compare the western engraving with the photograph. Mark common features including the shell, pool edge and stairs. Seek a modern survey and list the gaps for each period."
+      "next": "Walk all six stops on a physical phone at both quality settings. Record the device, resolution, median and 95th-percentile frame times, then retest framing, comparison and re-entry."
     },
     "sources": [
       {
@@ -30,9 +30,24 @@
         "url": "https://visualizingcultures.mit.edu/garden_perfect_brightness_03/ymy3_essay_05.pdf#page=9"
       },
       {
+        "zh": "史密森学会 · 塞弗幻灯片集，西门局部",
+        "en": "Smithsonian · West entrance, Sever collection",
+        "url": "https://ids.si.edu/ids/iiif/FS-FSA_A1998.01_65/100,16,2520,1995/full/0/default.jpg"
+      },
+      {
         "zh": "清华大学 · 数字复原研究回顾",
         "en": "Tsinghua University · Reconstruction research",
         "url": "https://www.tsinghua.edu.cn/info/1182/97060.htm"
+      },
+      {
+        "zh": "中研院 · 海晏堂与喷泉平面图，图九",
+        "en": "Academia Sinica · Plan of the fountains, fig. 9",
+        "url": "https://mingqing.sinica.edu.tw/Academic_Detail/785"
+      },
+      {
+        "zh": "钉钉 · 2021 年海晏堂遗址",
+        "en": "钉钉 · Haiyantang ruins in 2021",
+        "url": "https://commons.wikimedia.org/wiki/File:Haiyantang,_Old_Summer_Palace.jpg"
       }
     ]
   },

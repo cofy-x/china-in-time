@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-15",
+  "host": "Ubuntu 24.04.5 LTS / Intel Xeon 6982P-C / Chromium headless / SwiftShader",
+  "unit": "ms",
+  "desktop": {
+    "viewport": [1440, 900],
+    "deviceScaleFactor": 1,
+    "quality": "high",
+    "engine": "156.0.8078.4",
+    "mobile": false,
+    "cold": {
+      "ready": 7562,
+      "first": {
+        "drawCount": 1,
+        "calls": 526,
+        "triangles": 2151688,
+        "points": 14278,
+        "cached": false,
+        "reflection": {
+          "calls": 362,
+          "triangles": 1414312
+        },
+        "geometries": 165,
+        "textures": 12,
+        "width": 1440,
+        "height": 900
+      },
+      "resources": [
+        {
+          "path": "?inspect",
+          "transfer": 2582,
+          "encoded": 2282
+        },
+        {
+          "path": "haiyantang-Bv1yl0LQ.js",
+          "transfer": 1688,
+          "encoded": 1388
+        },
+        {
+          "path": "src-Cvt-Lazd.css",
+          "transfer": 8424,
+          "encoded": 8124
+        },
+        {
+          "path": "src-BObcGJq4.js",
+          "transfer": 44642,
+          "encoded": 44342
+        },
+        {
+          "path": "mark-fjbnrruC.svg",
+          "transfer": 539,
+          "encoded": 239
+        },
+        {
+          "path": "viewer-BqbhgD6M.js",
+          "transfer": 127268,
+          "encoded": 126968
+        },
+        {
+          "path": "mark-fjbnrruC.svg",
+          "transfer": 300,
+          "encoded": 239
+        },
+        {
+          "path": "three-core-BxbX1Ax7.js",
+          "transfer": 65828,
+          "encoded": 65528
+        },
+        {
+          "path": "qing.glb-DkzdzhRL.gz",
+          "transfer": 3541906,
+          "encoded": 3541606
+        },
+        {
+          "path": "qing-west-C1l1ULXo.webp",
+          "transfer": 177758,
+          "encoded": 177458
+        },
+        {
+          "path": "qing-walk.glb-BLsZDAyr.gz",
+          "transfer": 1055881,
+          "encoded": 1055581
+        }
+      ],
+      "bytes": 5026816
+    },
+    "warm": {
+      "ready": 8156,
+      "first": {
+        "drawCount": 1,
+        "calls": 526,
+        "triangles": 2151688,
+        "points": 14278,
+        "cached": false,
+        "reflection": {
+          "calls": 362,
+          "triangles": 1414312
+        },
+        "geometries": 165,
+        "textures": 12,
+        "width": 1440,
+        "height": 900
+      },
+      "resources": [
+        {
+          "path": "?inspect=",
+          "transfer": 2582,
+          "encoded": 2282
+        },
+        {
+          "path": "haiyantang-Bv1yl0LQ.js",
+          "transfer": 300,
+          "encoded": 1388
+        },
+        {
+          "path": "src-Cvt-Lazd.css",
+          "transfer": 300,
+          "encoded": 8124
+        },
+        {
+          "path": "src-BObcGJq4.js",
+          "transfer": 300,
+          "encoded": 44342
+        },
+        {
+          "path": "mark-fjbnrruC.svg",
+          "transfer": 300,
+          "encoded": 239
+        },
+        {
+          "path": "viewer-BqbhgD6M.js",
+          "transfer": 300,
+          "encoded": 126968
+        },
+        {
+          "path": "three-core-BxbX1Ax7.js",
+          "transfer": 300,
+          "encoded": 65528
+        },
+        {
+          "path": "qing-west-C1l1ULXo.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "qing.glb-DkzdzhRL.gz",
+          "transfer": 300,
+          "encoded": 3541606
+        },
+        {
+          "path": "qing-walk.glb-BLsZDAyr.gz",
+          "transfer": 300,
+          "encoded": 1055581
+        }
+      ],
+      "bytes": 5282
+    },
+    "software": true,
+    "start": {
+      "drawCount": 3,
+      "calls": 4,
+      "triangles": 23570,
+      "points": 7139,
+      "cached": true,
+      "walk": false,
+      "reflection": {
+        "calls": 0,
+        "triangles": 0
+      },
+      "geometries": 166,
+      "textures": 12,
+      "width": 1440,
+      "height": 900
+    },
+    "tour": {
+      "wallMs": 130279,
+      "draws": 2871,
+      "raf": {
+        "count": 4945,
+        "median": 16.7,
+        "p95": 50,
+        "p99": 50.1,
+        "max": 1900
+      },
+      "gapsOver100ms": 8,
+      "movingSizes": ["679×424"],
+      "walking": {
+        "count": 2170,
+        "median": 33.3,
+        "p95": 50,
+        "p99": 50.1,
+        "max": 250.1
+      },
+      "includingStarts": {
+        "count": 2175,
+        "median": 33.3,
+        "p95": 50,
+        "p99": 50.1,
+        "max": 8833
+      },
+      "peakPixels": 1296000,
+      "peakCalls": 163,
+      "peakTriangles": 708408,
+      "peakTextures": 15,
+      "peakGeometries": 317
+    }
+  },
+  "touch": {
+    "viewport": [390, 844],
+    "deviceScaleFactor": 2,
+    "quality": "low",
+    "engine": "156.0.8078.4",
+    "mobile": true,
+    "cold": {
+      "ready": 5041,
+      "first": {
+        "drawCount": 1,
+        "calls": 526,
+        "triangles": 1987150,
+        "points": 6050,
+        "cached": false,
+        "reflection": {
+          "calls": 362,
+          "triangles": 1315620
+        },
+        "geometries": 165,
+        "textures": 12,
+        "width": 468,
+        "height": 1013
+      },
+      "resources": [
+        {
+          "path": "?inspect",
+          "transfer": 2582,
+          "encoded": 2282
+        },
+        {
+          "path": "haiyantang-Bv1yl0LQ.js",
+          "transfer": 1688,
+          "encoded": 1388
+        },
+        {
+          "path": "src-Cvt-Lazd.css",
+          "transfer": 8424,
+          "encoded": 8124
+        },
+        {
+          "path": "src-BObcGJq4.js",
+          "transfer": 44642,
+          "encoded": 44342
+        },
+        {
+          "path": "mark-fjbnrruC.svg",
+          "transfer": 539,
+          "encoded": 239
+        },
+        {
+          "path": "viewer-BqbhgD6M.js",
+          "transfer": 127268,
+          "encoded": 126968
+        },
+        {
+          "path": "mark-fjbnrruC.svg",
+          "transfer": 300,
+          "encoded": 239
+        },
+        {
+          "path": "three-core-BxbX1Ax7.js",
+          "transfer": 65828,
+          "encoded": 65528
+        },
+        {
+          "path": "qing.glb-DkzdzhRL.gz",
+          "transfer": 3541906,
+          "encoded": 3541606
+        },
+        {
+          "path": "qing-west-C1l1ULXo.webp",
+          "transfer": 177758,
+          "encoded": 177458
+        },
+        {
+          "path": "qing-walk.glb-BLsZDAyr.gz",
+          "transfer": 1055881,
+          "encoded": 1055581
+        }
+      ],
+      "bytes": 5026816
+    },
+    "warm": {
+      "ready": 5731,
+      "first": {
+        "drawCount": 1,
+        "calls": 526,
+        "triangles": 1987150,
+        "points": 6050,
+        "cached": false,
+        "reflection": {
+          "calls": 362,
+          "triangles": 1315620
+        },
+        "geometries": 165,
+        "textures": 12,
+        "width": 468,
+        "height": 1013
+      },
+      "resources": [
+        {
+          "path": "?inspect=",
+          "transfer": 2582,
+          "encoded": 2282
+        },
+        {
+          "path": "haiyantang-Bv1yl0LQ.js",
+          "transfer": 300,
+          "encoded": 1388
+        },
+        {
+          "path": "src-Cvt-Lazd.css",
+          "transfer": 300,
+          "encoded": 8124
+        },
+        {
+          "path": "src-BObcGJq4.js",
+          "transfer": 300,
+          "encoded": 44342
+        },
+        {
+          "path": "mark-fjbnrruC.svg",
+          "transfer": 300,
+          "encoded": 239
+        },
+        {
+          "path": "viewer-BqbhgD6M.js",
+          "transfer": 300,
+          "encoded": 126968
+        },
+        {
+          "path": "qing-west-C1l1ULXo.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "three-core-BxbX1Ax7.js",
+          "transfer": 300,
+          "encoded": 65528
+        },
+        {
+          "path": "qing.glb-DkzdzhRL.gz",
+          "transfer": 300,
+          "encoded": 3541606
+        },
+        {
+          "path": "qing-walk.glb-BLsZDAyr.gz",
+          "transfer": 300,
+          "encoded": 1055581
+        }
+      ],
+      "bytes": 5282
+    },
+    "software": true,
+    "start": {
+      "drawCount": 3,
+      "calls": 4,
+      "triangles": 9698,
+      "points": 3025,
+      "cached": true,
+      "walk": false,
+      "reflection": {
+        "calls": 0,
+        "triangles": 0
+      },
+      "geometries": 166,
+      "textures": 12,
+      "width": 468,
+      "height": 1013
+    },
+    "tour": {
+      "wallMs": 125948,
+      "draws": 3442,
+      "raf": {
+        "count": 5614,
+        "median": 16.7,
+        "p95": 33.4,
+        "p99": 50,
+        "max": 1466.6
+      },
+      "gapsOver100ms": 7,
+      "movingSizes": ["365×789"],
+      "walking": {
+        "count": 2802,
+        "median": 33.3,
+        "p95": 33.4,
+        "p99": 50,
+        "max": 266.7
+      },
+      "includingStarts": {
+        "count": 2807,
+        "median": 33.3,
+        "p95": 33.4,
+        "p99": 50,
+        "max": 8116.4
+      },
+      "peakPixels": 474084,
+      "peakCalls": 163,
+      "peakTriangles": 553936,
+      "peakTextures": 15,
+      "peakGeometries": 317
+    }
+  },
+  "webkitFile": {
+    "host": "Ubuntu 24.04.5 LTS / Intel Xeon 6982P-C / WebKit 26.5 / LIBGL_ALWAYS_SOFTWARE=1",
+    "transport": "offline",
+    "before": {
+      "dateUTC": "2026-12-14",
+      "viewport": [390, 844],
+      "dpr": 2,
+      "quality": "low",
+      "softwareDetected": false,
+      "still": "468×1013",
+      "unit": "ms",
+      "tour": {
+        "wallMs": 123622,
+        "draws": 1676,
+        "raf": {
+          "count": 3922,
+          "median": 16,
+          "p95": 92,
+          "p99": 107,
+          "max": 212
+        },
+        "gapsOver100ms": 83,
+        "movingSizes": ["356×770"],
+        "walking": {
+          "count": 1015,
+          "median": 74,
+          "p95": 104,
+          "p99": 115,
+          "max": 152
+        },
+        "includingStarts": {
+          "count": 1020,
+          "median": 74,
+          "p95": 104,
+          "p99": 115,
+          "max": 7836
+        },
+        "peakPixels": 474084,
+        "peakCalls": 164,
+        "peakTriangles": 553936,
+        "peakTextures": 12,
+        "peakGeometries": 311
+      }
+    },
+    "after": {
+      "dateUTC": "2026-12-14",
+      "viewport": [390, 844],
+      "dpr": 2,
+      "quality": "low",
+      "softwareDetected": false,
+      "still": "468×1013",
+      "unit": "ms",
+      "tour": {
+        "wallMs": 122914,
+        "draws": 3977,
+        "raf": {
+          "count": 6256,
+          "median": 18,
+          "p95": 28,
+          "p99": 30,
+          "max": 219
+        },
+        "gapsOver100ms": 5,
+        "movingSizes": ["356×770"],
+        "walking": {
+          "count": 3308,
+          "median": 22,
+          "p95": 29,
+          "p99": 30,
+          "max": 68
+        },
+        "includingStarts": {
+          "count": 3313,
+          "median": 22,
+          "p95": 29,
+          "p99": 31,
+          "max": 7836
+        },
+        "peakPixels": 474084,
+        "peakCalls": 165,
+        "peakTriangles": 553936,
+        "peakTextures": 13,
+        "peakGeometries": 312
+      }
+    }
+  }
+}

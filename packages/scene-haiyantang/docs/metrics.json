@@ -1,0 +1,286 @@
+{
+  "engine": "156.0.8078.4",
+  "mobile": false,
+  "cold": {
+    "ready": 7622,
+    "first": {
+      "drawCount": 1,
+      "calls": 798,
+      "triangles": 2761380,
+      "points": 41002,
+      "cached": false,
+      "walk": false,
+      "reflection": {
+        "calls": 419,
+        "triangles": 1517020
+      },
+      "glass": {
+        "calls": 0,
+        "triangles": 0
+      },
+      "contact": {
+        "calls": 181,
+        "triangles": 586756
+      },
+      "geometries": 199,
+      "textures": 25,
+      "width": 1440,
+      "height": 900
+    },
+    "resources": [
+      {
+        "path": "?inspect",
+        "transfer": 959,
+        "encoded": 659
+      },
+      {
+        "path": "haiyantang-6V9mjAS0.js",
+        "transfer": 1691,
+        "encoded": 1391
+      },
+      {
+        "path": "src-BwckmOSe.js",
+        "transfer": 111720,
+        "encoded": 111420
+      },
+      {
+        "path": "src-BU0-GhSv.css",
+        "transfer": 15259,
+        "encoded": 14959
+      },
+      {
+        "path": "mark-fjbnrruC.svg",
+        "transfer": 539,
+        "encoded": 239
+      },
+      {
+        "path": "headings-HtzRIdfw.woff2",
+        "transfer": 41684,
+        "encoded": 41384
+      },
+      {
+        "path": "viewer-VFEM1yc8.js",
+        "transfer": 123453,
+        "encoded": 123153
+      },
+      {
+        "path": "three-webgl-BleDEs7h.js",
+        "transfer": 83944,
+        "encoded": 83644
+      },
+      {
+        "path": "three-core-DHsJIdVk.js",
+        "transfer": 65846,
+        "encoded": 65546
+      },
+      {
+        "path": "mark-fjbnrruC.svg",
+        "transfer": 300,
+        "encoded": 239
+      },
+      {
+        "path": "frontispiece-CJYaYzxH.webp",
+        "transfer": 275364,
+        "encoded": 275064
+      },
+      {
+        "path": "qing.glb-hyt2-ByYwInym.gz",
+        "transfer": 3417685,
+        "encoded": 3417385
+      },
+      {
+        "path": "clouds-DcP69eH-.webp",
+        "transfer": 199880,
+        "encoded": 199580
+      },
+      {
+        "path": "mineral-m0eeR0Vp.webp",
+        "transfer": 148734,
+        "encoded": 148434
+      },
+      {
+        "path": "qing-floor-AOxKGVGJ.png",
+        "transfer": 141694,
+        "encoded": 141394
+      },
+      {
+        "path": "finish-sH5NBLN8.webp",
+        "transfer": 110626,
+        "encoded": 110326
+      },
+      {
+        "path": "qing-walk.glb-hyt2-BXUJEYpg.gz",
+        "transfer": 867845,
+        "encoded": 867545
+      }
+    ],
+    "bytes": 5607223
+  },
+  "warm": {
+    "ready": 7010,
+    "first": {
+      "drawCount": 1,
+      "calls": 798,
+      "triangles": 2761380,
+      "points": 41002,
+      "cached": false,
+      "walk": false,
+      "reflection": {
+        "calls": 419,
+        "triangles": 1517020
+      },
+      "glass": {
+        "calls": 0,
+        "triangles": 0
+      },
+      "contact": {
+        "calls": 181,
+        "triangles": 586756
+      },
+      "geometries": 199,
+      "textures": 25,
+      "width": 1440,
+      "height": 900
+    },
+    "resources": [
+      {
+        "path": "?inspect=",
+        "transfer": 959,
+        "encoded": 659
+      },
+      {
+        "path": "haiyantang-6V9mjAS0.js",
+        "transfer": 300,
+        "encoded": 1391
+      },
+      {
+        "path": "src-BwckmOSe.js",
+        "transfer": 300,
+        "encoded": 111420
+      },
+      {
+        "path": "src-BU0-GhSv.css",
+        "transfer": 300,
+        "encoded": 14959
+      },
+      {
+        "path": "mark-fjbnrruC.svg",
+        "transfer": 300,
+        "encoded": 239
+      },
+      {
+        "path": "headings-HtzRIdfw.woff2",
+        "transfer": 300,
+        "encoded": 0
+      },
+      {
+        "path": "viewer-VFEM1yc8.js",
+        "transfer": 300,
+        "encoded": 123153
+      },
+      {
+        "path": "three-core-DHsJIdVk.js",
+        "transfer": 300,
+        "encoded": 65546
+      },
+      {
+        "path": "three-webgl-BleDEs7h.js",
+        "transfer": 300,
+        "encoded": 83644
+      },
+      {
+        "path": "frontispiece-CJYaYzxH.webp",
+        "transfer": 300,
+        "encoded": 0
+      },
+      {
+        "path": "qing.glb-hyt2-ByYwInym.gz",
+        "transfer": 300,
+        "encoded": 3417385
+      },
+      {
+        "path": "clouds-DcP69eH-.webp",
+        "transfer": 300,
+        "encoded": 199580
+      },
+      {
+        "path": "mineral-m0eeR0Vp.webp",
+        "transfer": 300,
+        "encoded": 148434
+      },
+      {
+        "path": "finish-sH5NBLN8.webp",
+        "transfer": 300,
+        "encoded": 110326
+      },
+      {
+        "path": "qing-floor-AOxKGVGJ.png",
+        "transfer": 300,
+        "encoded": 141394
+      },
+      {
+        "path": "qing-walk.glb-hyt2-BXUJEYpg.gz",
+        "transfer": 300,
+        "encoded": 867545
+      }
+    ],
+    "bytes": 5459
+  },
+  "software": true,
+  "start": {
+    "drawCount": 3,
+    "calls": 10,
+    "triangles": 64620,
+    "points": 20501,
+    "cached": true,
+    "walk": false,
+    "reflection": {
+      "calls": 0,
+      "triangles": 0
+    },
+    "glass": {
+      "calls": 0,
+      "triangles": 0
+    },
+    "contact": {
+      "calls": 0,
+      "triangles": 0
+    },
+    "geometries": 200,
+    "textures": 25,
+    "width": 1440,
+    "height": 900
+  },
+  "tour": {
+    "wallMs": 151587,
+    "draws": 3965,
+    "raf": {
+      "count": 5680,
+      "median": 16.7,
+      "p95": 50,
+      "p99": 50.1,
+      "max": 1616.6
+    },
+    "gapsOver100ms": 14,
+    "movingSizes": ["679×424"],
+    "walking": {
+      "count": 2852,
+      "median": 33.3,
+      "p95": 50,
+      "p99": 50.1,
+      "max": 383.3
+    },
+    "includingStarts": {
+      "count": 2859,
+      "median": 33.3,
+      "p95": 50,
+      "p99": 50.1,
+      "max": 383.3
+    },
+    "peakPixels": 1296000,
+    "peakCalls": 333,
+    "peakTriangles": 854123,
+    "peakTextures": 27,
+    "peakGeometries": 404
+  }
+}

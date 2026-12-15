@@ -1,0 +1,346 @@
+#water-study[data-dial] {
+  --diameter: min(35vw, 60vh, 490px);
+  --lettering: 'West Court Text', var(--serif);
+}
+#water-study[data-dial]:not([data-unframed]) {
+  background:
+    linear-gradient(0deg, #041818e0, rgba(0, 15, 20, 0.59) 11%, transparent 34%),
+    radial-gradient(ellipse at 92% 51%, #0819167d, transparent 52%);
+}
+#water-study[data-dial] h2 {
+  font-family: var(--lettering);
+}
+.dial-layout {
+  position: absolute;
+  inset: calc(var(--cap) + 44px) var(--edge) var(--foot);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--diameter);
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  align-items: center;
+  column-gap: clamp(10px, 3vw, 55px);
+}
+#water-study .dial-pane {
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+  grid-column: 1;
+  grid-row: 1;
+}
+#water-study button.dial-pane:is(:hover, :focus):enabled {
+  background-color: transparent;
+}
+#water-study .dial-pane:active {
+  cursor: grabbing;
+}
+.horary-face {
+  width: var(--diameter);
+  aspect-ratio: 1;
+  grid-column: 2;
+  grid-row: 1/-1;
+  position: relative;
+  filter: drop-shadow(0 15px 37px #08141380) drop-shadow(0 3px 5px #07181594);
+  transform: translateY(-4%);
+}
+.horary-face,
+.horary-face button {
+  touch-action: none;
+}
+.horary-metal {
+  display: block;
+  width: 100%;
+  pointer-events: none;
+}
+.horary-pointer {
+  transform-origin: 0 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .horary-pointer {
+    transition: rotate 0.27s cubic-bezier(0.25, 0.83, 0.34, 1);
+  }
+}
+[data-noon] .horary-pointer {
+  opacity: 0;
+}
+[data-noon] .horary-sun {
+  fill: url(#inlay);
+}
+#water-study .horary-face button {
+  position: absolute;
+  translate: -50% -50%;
+  width: 17%;
+  min-width: 0;
+  height: 17%;
+  min-height: 0;
+  flex-direction: column;
+  gap: calc(var(--diameter) * 0.006);
+  border-radius: 50%;
+  color: #ffedc6;
+  line-height: 1.05;
+  text-shadow: 0 1px 3px #031919a8;
+  font-size: clamp(16px, calc(var(--diameter) * 0.069), 32px);
+  font-family: var(--lettering);
+}
+#water-study .horary-face button > * {
+  pointer-events: none;
+}
+#water-study .horary-face small {
+  font: 500 clamp(11px, calc(var(--diameter) * 0.038), 19px) / 1.15 var(--lettering);
+  color: #edc289;
+}
+#water-study .horary-face button:not(.horary-centre)[aria-pressed='true'],
+#water-study .horary-face button:not(.horary-centre)[aria-pressed='true'] small {
+  color: #262115;
+  text-shadow: 0 1px 1px #faeac1;
+}
+#water-study .horary-face button.horary-centre {
+  width: 35%;
+  height: 35%;
+  top: 50%;
+  left: 50%;
+  gap: calc(var(--diameter) * 0.013);
+  font-size: clamp(20px, calc(var(--diameter) * 0.082), 41px);
+}
+#water-study .horary-centre span {
+  letter-spacing: 0.12em;
+  margin-right: -0.12em;
+}
+#water-study .horary-centre svg {
+  width: 28%;
+  color: #ffdaa1;
+}
+#water-study .horary-centre small {
+  letter-spacing: 0.14em;
+}
+#water-study .horary-centre[aria-pressed='true'] small {
+  color: #ffe9bd;
+}
+:lang(en) #water-study .horary-face small {
+  font:
+    500 clamp(10px, calc(var(--diameter) * 0.033), 16px) / 1.2 Georgia,
+    serif;
+  letter-spacing: 0;
+}
+:lang(en) #water-study .horary-centre span {
+  margin: 0;
+  letter-spacing: 0;
+}
+.dial-caption {
+  grid-row: 2;
+  grid-column: 1;
+  display: flex;
+  align-items: center;
+  gap: clamp(13px, 1.8vw, 34px);
+  text-shadow: 0 2px 9px #0c1c19;
+  margin-bottom: clamp(14px, 2.1vh, 32px);
+}
+.dial-caption strong {
+  font:
+    400 clamp(48px, 5.6vw, 104px) / 1 'West Court Brush',
+    var(--serif);
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+:lang(en) .dial-caption strong {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 82px);
+  letter-spacing: 0;
+}
+.dial-caption > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.26em;
+  border-left: 1px solid #fff3cb8a;
+  padding-left: clamp(13px, 1.8vw, 34px);
+  line-height: 1.24;
+}
+.dial-caption span {
+  font-size: clamp(15px, 1.33vw, 24px);
+  font-family: Georgia, var(--serif);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.069em;
+  white-space: nowrap;
+  color: var(--gold);
+}
+.dial-caption small {
+  font-size: clamp(13px, 1vw, 18px);
+  letter-spacing: 0.13em;
+}
+:lang(en) .dial-caption small {
+  letter-spacing: 0;
+}
+.dial-keys {
+  grid-row: 3;
+  grid-column: 1;
+  display: flex;
+  align-items: center;
+  gap: clamp(6px, 1vw, 19px);
+  text-shadow: 0 1px 2px #0008;
+}
+#water-study .dial-keys button {
+  border-radius: 24px;
+  padding: 0 15px;
+  color: var(--cream);
+  background: #0c262784;
+  border: 1px solid #fbeecf63;
+}
+#water-study .dial-keys svg {
+  width: 18px;
+}
+#water-study .dial-keys [data-dial='play'] {
+  padding: 0;
+}
+#water-study .dial-keys button:is([aria-pressed='true'], [data-dial='play'], :hover) {
+  color: var(--ink);
+  background: var(--cream);
+  text-shadow: none;
+}
+#dial-notes {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  translate: -50% -50%;
+  padding: clamp(24px, 4vw, 54px);
+  width: min(530px, 92vw);
+  max-height: 88%;
+  overflow: auto;
+  background: var(--paper);
+  color: var(--ink);
+  z-index: 2;
+  box-shadow:
+    0 12px 72px #03141383,
+    0 0 0 220vmax #001513ab;
+  user-select: text;
+}
+#dial-notes h3 {
+  font: 500 24px/1.4 var(--lettering);
+  margin: 0 28px 12px 0;
+}
+#dial-notes p {
+  font: 400 16px/1.8 var(--serif);
+  margin: 0 0 1em;
+}
+#dial-notes small {
+  color: var(--muted);
+  font-size: 14px;
+}
+#water-study #dial-notes button {
+  position: absolute;
+  top: 10px;
+  right: 9px;
+  color: var(--ink);
+}
+#dial-notes:focus-visible {
+  outline-offset: 2px;
+}
+#water-study[data-unframed] .dial-layout {
+  inset: 0;
+  display: block;
+}
+#water-study[data-unframed] .dial-layout > :not(.dial-pane) {
+  visibility: hidden;
+}
+@media (max-width: 980px) {
+  #water-study .dial-keys button {
+    padding: 0 9px;
+    font-size: 14px;
+    gap: 4px;
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  #water-study[data-dial] {
+    --diameter: min(77vw, 39vh, 414px);
+    --foot: max(env(safe-area-inset-bottom), 14px);
+  }
+  #water-study[data-dial]:not([data-unframed]) {
+    background: linear-gradient(0deg, #051919ec, #001819b8 36%, transparent 65%);
+  }
+  .dial-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto auto auto;
+    justify-items: center;
+    row-gap: clamp(6px, 1vh, 13px);
+  }
+  #water-study .horary-face {
+    grid-column: 1;
+    grid-row: 3;
+    transform: none;
+  }
+  .dial-caption {
+    margin: 0;
+    gap: 12px;
+  }
+  .dial-caption strong {
+    font-size: clamp(40px, 6vh, 68px);
+  }
+  .dial-caption > div {
+    padding-left: 12px;
+    gap: 2px;
+  }
+  .dial-caption span {
+    font-size: 15px;
+  }
+  .dial-caption small {
+    font-size: 12px;
+  }
+  .dial-keys {
+    grid-row: 4;
+    width: min(100%, 433px);
+    justify-content: space-between;
+    gap: 4px;
+  }
+}
+@media (max-width: 759px) and (min-aspect-ratio: 1/1), (max-width: 367px) {
+  #water-study .dial-keys button {
+    font-size: 13px;
+    padding: 0 8px;
+  }
+  #water-study .dial-keys button:not([data-dial='play']) svg {
+    display: none;
+  }
+}
+@media (max-height: 525px) and (min-aspect-ratio: 1/1) {
+  #water-study[data-dial] {
+    --cap: max(2px, env(safe-area-inset-top));
+    --foot: max(8px, env(safe-area-inset-bottom));
+    --diameter: min(42vw, 76vh, 349px);
+  }
+  #water-study[data-dial] h2 {
+    font-size: 16px;
+  }
+  .dial-layout {
+    column-gap: 10px;
+  }
+  .dial-caption {
+    margin-bottom: 7px;
+    gap: 11px;
+  }
+  .dial-caption strong {
+    font-size: 40px;
+  }
+  .dial-caption > div {
+    padding-left: 11px;
+    gap: 1px;
+  }
+  .dial-caption small {
+    font-size: 12px;
+  }
+  .horary-face {
+    transform: translateY(-2%);
+  }
+}
+
+@media (max-width: 380px) {
+  #water-study[data-dial] header [data-dial='exit'] span {
+    display: none;
+  }
+  :lang(en) #water-study .horary-face small {
+    font-size: clamp(9px, 1.63vh, 11px);
+  }
+  #panel [data-action='water-study'] {
+    padding: 5px 13px;
+    font-size: 14px;
+  }
+  #panel [data-action='water-study'] svg {
+    flex-shrink: 0;
+  }
+}

@@ -16,5 +16,11 @@
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["apps/**/*.ts", "catalog/**/*.ts", "scripts/**/*.ts", "tests/**/*.ts"]
+  "include": [
+    "apps/**/*.ts",
+    "catalog/**/*.ts",
+    "packages/*/src/**/*.ts",
+    "scripts/**/*.ts",
+    "tests/**/*.ts"
+  ]
 }
